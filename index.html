@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aliyan's Perfume</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a href="#home" class="brand"><img src="images/logo.png" alt="Aliyan's Fragrance logo"><span>Aliyan's Perfume</span></a>
+  <nav><a href="#home">Home</a><a href="#shop">Shop</a><a href="#contact">Contact</a></nav>
+  <button id="openCart" class="cart-btn">Cart (<span id="count">0</span>)</button>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <h1 id="typed" aria-label="Aliyan's Perfume"></h1>
+    <p>Eau de Parfum, 50ml. Choose your scent and order on WhatsApp.</p>
+    <a href="#shop" class="btn">Shop perfumes</a>
+  </section>
+
+  <section id="shop" class="shop">
+    <h2>Our perfumes</h2>
+    <div id="products" class="grid"></div>
+  </section>
+</main>
+
+<footer id="contact">
+  <img src="images/logo.png" alt="">
+  <p>WhatsApp: <a href="https://wa.me/923312931801">0331 2931801</a></p>
+  <p>Email: <a href="mailto:humair@gmail.com">humair@gmail.com</a></p>
+  <small>© <span id="year"></span> Aliyan's Perfume</small>
+</footer>
+
+<div id="shade" class="shade"></div>
+<aside id="cart" class="drawer" aria-label="Your cart">
+  <div class="row"><h2>Your cart</h2><button id="closeCart" class="link">Close</button></div>
+  <div id="items"></div>
+  <p id="total" class="total"></p>
+  <form id="order">
+    <input name="name" placeholder="Your name" required>
+    <input name="phone" type="tel" placeholder="Phone number" required>
+    <input name="city" placeholder="City" required>
+    <textarea name="address" rows="3" placeholder="Full delivery address" required></textarea>
+    <textarea name="note" rows="2" placeholder="Message (optional)"></textarea>
+    <button class="btn" type="submit">Confirm order on WhatsApp</button>
+    <p id="status" role="status"></p>
+  </form>
+</aside>
+<script src="script.js"></script>
+</body>
+</html>
